@@ -37,6 +37,13 @@ actionbar.leave_vehicle=§ePress shift to dismount
 actionbar.playing_as=§7Playing as %s
 scoreboard.ingame.title=§a§lSmash §8| §cLives
 title.go=§a§lGo!
+title.lucky_potion.speed=Speed
+title.lucky_potion.invisibility=Invisibility
+title.lucky_potion.jump_boost=Jump Boost
+title.lucky_potion.fire_resistance=Fire Resistance
+title.lucky_potion.creeper_swarm=Creeper Swarm
+title.lucky_potion.airstrike=Airstrike
+title.lucky_potion.bow_shotgun=Shotgun
 
 inventory.advanced_items=§eAdvanced items
 item.advanced_items=§8➤ §e§lAdvanced items §8▎ §7Right click

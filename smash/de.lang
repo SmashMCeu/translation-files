@@ -37,6 +37,13 @@ actionbar.leave_vehicle=§eDrücke Shift zum absteigen
 actionbar.playing_as=§7Du spielst %s
 scoreboard.ingame.title=§a§lSmash §8| §cLeben
 title.go=§a§lLos!
+title.lucky_potion.speed=Geschwindigkeit
+title.lucky_potion.invisibility=Unsichtbarkeit
+title.lucky_potion.jump_boost=Sprungkraft
+title.lucky_potion.fire_resistance=Feuerresistenz
+title.lucky_potion.creeper_swarm=Creeper-Schwarm
+title.lucky_potion.airstrike=Luftangriff
+title.lucky_potion.bow_shotgun=Schrotflinte
 
 inventory.advanced_items=§eErweiterte Items
 item.advanced_items=§8➤ §e§lErweiterte Items §8▎ §7Rechtsklick
