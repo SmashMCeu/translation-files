@@ -377,3 +377,27 @@ chat.giftblock.found=§a%s §7found a gift!
 chat.status.set=§7Your status is now §a%s
 chat.status.cleared=§7Your status was deleted.
 chat.status.too_long=§cThe given status is too long
+
+# Sleigh track editor (staff)
+command.sleightrack.help.set=§b/sleightrack set <nr> §7- Mark the block under your feet as a route point
+command.sleightrack.help.remove=§b/sleightrack remove <nr> §7- Delete a marker; numbers stay reserved
+command.sleightrack.help.list=§b/sleightrack list §7- List this world's markers
+command.sleightrack.help.view=§b/sleightrack view §7- Toggle the private marker preview
+command.sleightrack.help.check=§b/sleightrack check §7- Validate the route and its clearance
+command.sleightrack.set=§aMarker %d saved. Changes apply on the next track build.
+command.sleightrack.removed=§aMarker removed. Changes apply on the next track build.
+command.sleightrack.missing=§cThat marker number does not exist.
+command.sleightrack.list.empty=§7No markers are saved in this world yet.
+command.sleightrack.list.entry=§bMarker %d §7- %d, %d, %d
+command.sleightrack.view.on=§aMarker preview on.
+command.sleightrack.view.off=§7Marker preview off.
+command.sleightrack.check=§aRoute valid: %d snow blocks.
+command.sleightrack.unknown=§cUse /sleightrack for the command overview.
+command.sleightrack.error=§cSleigh track: %s
+
+# Gadget debug
+command.gadgets.debug.unknown_action=§7Unknown action §e%s§7; use tab completion after §e/gadgets debug %s§7.
+command.gadgets.debug.enabled=§7%s debug §aenabled§7.
+command.gadgets.debug.disabled=§7%s debug §cdisabled§7.
+command.gadgets.debug.unavailable=§c%s debug is not available yet.
+command.gadgets.debug.reason=§c%s

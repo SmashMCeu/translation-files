@@ -376,3 +376,27 @@ chat.giftblock.found=§a%s §7hat ein Geschenk gefunden!
 chat.status.set=§7Dein Status ist jetzt §a%s
 chat.status.cleared=§7Dein Status wurde gelöscht.
 chat.status.too_long=§cDer Status ist zu lang.
+
+# Schneestrecke (Team)
+command.sleightrack.help.set=§b/sleightrack set <Nr> §7- Markiert den Block unter deinen Füßen als Streckenpunkt
+command.sleightrack.help.remove=§b/sleightrack remove <Nr> §7- Löscht einen Marker; Nummern bleiben reserviert
+command.sleightrack.help.list=§b/sleightrack list §7- Marker der aktuellen Welt auflisten
+command.sleightrack.help.view=§b/sleightrack view §7- Private Markeransicht umschalten
+command.sleightrack.help.check=§b/sleightrack check §7- Streckenverlauf und freien Platz prüfen
+command.sleightrack.set=§aMarker %d gespeichert. Änderungen gelten beim nächsten Streckenaufbau.
+command.sleightrack.removed=§aMarker gelöscht. Änderungen gelten beim nächsten Streckenaufbau.
+command.sleightrack.missing=§cDiese Markernummer existiert nicht.
+command.sleightrack.list.empty=§7In dieser Welt sind noch keine Marker gespeichert.
+command.sleightrack.list.entry=§bMarker %d §7- %d, %d, %d
+command.sleightrack.view.on=§aMarkeransicht an.
+command.sleightrack.view.off=§7Markeransicht aus.
+command.sleightrack.check=§aStrecke gültig: %d Schneeblöcke.
+command.sleightrack.unknown=§cNutze /sleightrack für die Befehlsübersicht.
+command.sleightrack.error=§cSchneestrecke: %s
+
+# Gadget-Debug
+command.gadgets.debug.unknown_action=§7Unbekannte Aktion §e%s§7; nutze die Tab-Vervollständigung nach §e/gadgets debug %s§7.
+command.gadgets.debug.enabled=§7%s-Debug §aeingeschaltet§7.
+command.gadgets.debug.disabled=§7%s-Debug §causgeschaltet§7.
+command.gadgets.debug.unavailable=§c%s-Debug ist noch nicht verfügbar.
+command.gadgets.debug.reason=§c%s
