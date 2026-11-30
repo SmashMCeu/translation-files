@@ -344,14 +344,14 @@ command.sleightrack.help.remove=§b/sleightrack remove <nr> §7- delet a marker;
 command.sleightrack.help.list=§b/sleightrack list §7- list thiz world'z markerz
 command.sleightrack.help.view=§b/sleightrack view §7- toggle ur private marker preview
 command.sleightrack.help.check=§b/sleightrack check §7- check da route n itz space
-command.sleightrack.set=§aMarker %d saved. changez apply on da next track build.
+command.sleightrack.set=§aMarker %s saved. changez apply on da next track build.
 command.sleightrack.removed=§aMarker deleted. changez apply on da next track build.
 command.sleightrack.missing=§cno such marker number.
 command.sleightrack.list.empty=§7no markerz saved in thiz world yet.
-command.sleightrack.list.entry=§bmarker %d §7- %d, %d, %d
+command.sleightrack.list.entry=§bmarker %s §7- %s, %s, %s
 command.sleightrack.view.on=§amarker preview on.
 command.sleightrack.view.off=§7marker preview off.
-command.sleightrack.check=§aroute valid: %d snow blockz.
+command.sleightrack.check=§aroute valid: %s snow blockz.
 command.sleightrack.unknown=§cuse /sleightrack for da command overview.
 command.sleightrack.error=§csleigh track: %s
 

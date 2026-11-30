@@ -383,14 +383,14 @@ command.sleightrack.help.remove=§b/sleightrack remove <Nr> §7- Löscht einen M
 command.sleightrack.help.list=§b/sleightrack list §7- Marker der aktuellen Welt auflisten
 command.sleightrack.help.view=§b/sleightrack view §7- Private Markeransicht umschalten
 command.sleightrack.help.check=§b/sleightrack check §7- Streckenverlauf und freien Platz prüfen
-command.sleightrack.set=§aMarker %d gespeichert. Änderungen gelten beim nächsten Streckenaufbau.
+command.sleightrack.set=§aMarker %s gespeichert. Änderungen gelten beim nächsten Streckenaufbau.
 command.sleightrack.removed=§aMarker gelöscht. Änderungen gelten beim nächsten Streckenaufbau.
 command.sleightrack.missing=§cDiese Markernummer existiert nicht.
 command.sleightrack.list.empty=§7In dieser Welt sind noch keine Marker gespeichert.
-command.sleightrack.list.entry=§bMarker %d §7- %d, %d, %d
+command.sleightrack.list.entry=§bMarker %s §7- %s, %s, %s
 command.sleightrack.view.on=§aMarkeransicht an.
 command.sleightrack.view.off=§7Markeransicht aus.
-command.sleightrack.check=§aStrecke gültig: %d Schneeblöcke.
+command.sleightrack.check=§aStrecke gültig: %s Schneeblöcke.
 command.sleightrack.unknown=§cNutze /sleightrack für die Befehlsübersicht.
 command.sleightrack.error=§cSchneestrecke: %s
 
