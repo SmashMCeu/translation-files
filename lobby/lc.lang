@@ -355,6 +355,15 @@ command.sleightrack.check=§aroute valid: %s snow blockz.
 command.sleightrack.unknown=§cuse /sleightrack for da command overview.
 command.sleightrack.error=§csleigh track: %s
 
+command.sleightrack.build_failed=§cdA sleigh track culd not be built: %s
+command.sleightrack.error.markers_min=§cat least 2 markerz r needed.
+command.sleightrack.error.markers_max=§cmax 256 markerz allowd.
+command.sleightrack.error.markers_world=§call markerz must be in da same world.
+command.sleightrack.error.markers_spacing=§cmarkerz must be 1 to 128 blockz apart horizontal.
+command.sleightrack.error.slope=§ctoo steep: max 1 block up per 2 blockz track.
+command.sleightrack.error.height=§ctrack leavz da usable world height.
+command.sleightrack.error.size=§ctrack too big (max 20000 blockz).
+
 # Gadget debug
 command.gadgets.debug.unknown_action=§7unknown action §e%s§7; use tab completion after §e/gadgets debug %s§7.
 command.gadgets.debug.enabled=§7%s debug §aenabled§7.

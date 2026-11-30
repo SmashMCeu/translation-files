@@ -394,6 +394,15 @@ command.sleightrack.check=§aStrecke gültig: %s Schneeblöcke.
 command.sleightrack.unknown=§cNutze /sleightrack für die Befehlsübersicht.
 command.sleightrack.error=§cSchneestrecke: %s
 
+command.sleightrack.build_failed=§cDie Schneestrecke konnte nicht aufgebaut werden: %s
+command.sleightrack.error.markers_min=§cMindestens zwei Marker sind erforderlich.
+command.sleightrack.error.markers_max=§cMaximal 256 Marker sind erlaubt.
+command.sleightrack.error.markers_world=§cMarker müssen in derselben Welt liegen.
+command.sleightrack.error.markers_spacing=§cMarker müssen horizontal 1 bis 128 Blöcke auseinanderliegen.
+command.sleightrack.error.slope=§cSteigung zu steil: höchstens 1 Block Höhe pro 2 Blöcke Strecke.
+command.sleightrack.error.height=§cStrecke liegt außerhalb der nutzbaren Welthöhe.
+command.sleightrack.error.size=§cStrecke zu groß (maximal 20000 Blöcke).
+
 # Gadget-Debug
 command.gadgets.debug.unknown_action=§7Unbekannte Aktion §e%s§7; nutze die Tab-Vervollständigung nach §e/gadgets debug %s§7.
 command.gadgets.debug.enabled=§7%s-Debug §aeingeschaltet§7.
