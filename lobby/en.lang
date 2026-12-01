@@ -78,6 +78,9 @@ item.name.pumpkin_boots=§6Pumpkin boots
 item.name.santa_head=§cSanta
 item.name.ice_boots=§dIce boots
 item.name.snowman_pet=§fSnowman-Pet
+item.name.snowballer=§fSnowballer
+item.name.frosty_pet=§bFrosty
+item.name.sleigh=§c§lChristmas Sleigh
 item.name.christmas_tree=§cChristmas tree
 item.name.easterbow=§cEaster bow
 item.name.easter_boots=§dEaster boots
@@ -122,6 +125,7 @@ item.trick_or_treat.choose=§6Pick a pumpkin!
 item.trick_or_treat.collected=§6Caught: §f%s §7of 9 candies
 item.trick_or_treat.catch=§7Catch candy, then right-click to throw it at players!
 item.trick_or_treat.hit=§6Sugar rush!
+item.trick_or_treat.combo=§6Combo §e×%s
 item.trick_or_treat.chain_target=§6Candy rain!
 item.trick_or_treat.reward=§e%s throwing candies received
 item.trick_or_treat.treat=§6Treat!
@@ -133,6 +137,7 @@ chat.pixel_painter=§7Use this item on the outer barrier around spawn.<br>§e⚠
 chat.pixel_painter.info=§7This pixel was last modified by §a%s §e%s §7ago.
 
 chat.gadget_disabled=§cYour gadget §e%s §cis now disabled.
+chat.sleigh.no_room=§cNot enough room for the sleigh here.
 
 # Chest opening
 item.name.use_key=§a§lUse a key
@@ -224,6 +229,8 @@ entity.play_football=§a§lMinigame: §b§lFootball
 entity.play_ttt=§a§lMinigame: §c§lTicTacToe
 entity.play_snake=§a§lMinigame: §2§lSnake
 actionbar.global_spinner=Global spinner: %s
+actionbar.snowballer.size=§7L-Click: Shoot §8▍ %s §8▍ §e%s§7s
+actionbar.sleigh.hud=§e%s km/h §8▍ §7Drift %s
 chat.become_partner=§7You want to apply for a partnership with SmashMC? Please contact us on our Discord (§3/discord§7).
 
 # Osterevent
@@ -370,3 +377,36 @@ chat.giftblock.found=§a%s §7found a gift!
 chat.status.set=§7Your status is now §a%s
 chat.status.cleared=§7Your status was deleted.
 chat.status.too_long=§cThe given status is too long
+
+# Sleigh track editor (staff)
+command.sleightrack.help.set=§b/sleightrack set <nr> §7- Mark the block under your feet as a route point
+command.sleightrack.help.remove=§b/sleightrack remove <nr> §7- Delete a marker; numbers stay reserved
+command.sleightrack.help.list=§b/sleightrack list §7- List this world's markers
+command.sleightrack.help.view=§b/sleightrack view §7- Toggle the private marker preview
+command.sleightrack.help.check=§b/sleightrack check §7- Validate the route and its clearance
+command.sleightrack.set=§aMarker %s saved. Changes apply on the next track build.
+command.sleightrack.removed=§aMarker removed. Changes apply on the next track build.
+command.sleightrack.missing=§cThat marker number does not exist.
+command.sleightrack.list.empty=§7No markers are saved in this world yet.
+command.sleightrack.list.entry=§bMarker %s §7- %s, %s, %s
+command.sleightrack.view.on=§aMarker preview on.
+command.sleightrack.view.off=§7Marker preview off.
+command.sleightrack.check=§aRoute valid: %s snow blocks.
+command.sleightrack.unknown=§cUse /sleightrack for the command overview.
+command.sleightrack.error=§cSleigh track: %s
+
+command.sleightrack.build_failed=§cThe sleigh track could not be built: %s
+command.sleightrack.error.markers_min=§cAt least two markers are required.
+command.sleightrack.error.markers_max=§cAt most 256 markers are allowed.
+command.sleightrack.error.markers_world=§cAll markers must be in the same world.
+command.sleightrack.error.markers_spacing=§cMarkers must be 1 to 128 blocks apart horizontally.
+command.sleightrack.error.slope=§cSlope too steep: at most 1 block of height per 2 blocks of track.
+command.sleightrack.error.height=§cThe track leaves the usable world height.
+command.sleightrack.error.size=§cThe track is too large (maximum 20000 blocks).
+
+# Gadget debug
+command.gadgets.debug.unknown_action=§7Unknown action §e%s§7; use tab completion after §e/gadgets debug %s§7.
+command.gadgets.debug.enabled=§7%s debug §aenabled§7.
+command.gadgets.debug.disabled=§7%s debug §cdisabled§7.
+command.gadgets.debug.unavailable=§c%s debug is not available yet.
+command.gadgets.debug.reason=§c%s
