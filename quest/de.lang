@@ -18,6 +18,7 @@ chat.reward.coins=§aDir wurden §6%s Coins §afür das Abschließen der Quest g
 chat.reward.command=§aDu hast §e%s §aals Belohnung für das Abschließen der Quest erhalten!
 chat.reward.summary=§aDu hast %s §afür das Abschließen der Quest erhalten!
 chat.reward.label.coins=§6%s Coins
+chat.reward.label.keys=§e%s Schlüssel
 chat.reward.label.pro_token=§3%s Pro-Token
 chat.reward.label.rank=§b%s Tag(e) %s
 chat.reward.key_usage=§7Öffne das Chestopening mit §e/chestopening§7, um deine Schlüssel auszugeben.
