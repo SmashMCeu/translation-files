@@ -23,7 +23,7 @@ chat.reward.label.pro_token=§3%s Pro-Token
 chat.reward.label.rank=§b%s Tag(e) %s
 chat.reward.key_usage=§7Öffne das Chestopening mit §e/chestopening§7 um deine Schlüssel auszugeben.
 chat.reward.vipkeys=§aDu hast §e%s VIP-Key(s) §afür das Abschließen der Quest erhalten. Nutze diese in Smash, um Pro-Charaktere auszuprobieren.
-chat.reward.pro_token_info=§7Ein Pro-Token lässt dich einen Pro-Charakter für eine Runde spielen. Wähle ihn vor dem Rundenstart in der §eCharakterauswahl§7. Dann wird er verbraucht.
+chat.reward.pro_token_info=§7Ein Pro-Token ermöglicht dir, auch ohne Pro einen Pro-Charakter in der §eCharakterauswahl§7 für eine Runde auszuwählen.
 chat.reward.only_on_lobby=§cDiese Belohnung kann nur in der Lobby abgeholt werden.
 
 chat.quest.progressed=§eFortschritt: §b%s §7(§3%s§7/§3%s§7)
