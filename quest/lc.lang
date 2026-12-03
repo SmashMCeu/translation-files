@@ -1,3 +1,11 @@
+chat.reward.summary=§au got %s §afor doin teh quest!
+chat.reward.label.coins=§6%s coinz
+chat.reward.label.keys=§e%s key(z)
+chat.reward.label.pro_token=§3%s pro token(z)
+chat.reward.label.rank=§b%s day(z) %s
+chat.reward.key_usage=§7open teh chest opening wif §e/chestopening §7to spend ur keyz.
+chat.reward.pro_token_info=§7a pro token letz u play 1 pro character for a single round. pick it in teh §echaracter selection §7before teh round startz; teh token iz spent then.
+
 christmas_2026.1.name=go-gettr
 christmas_2026.1.description=play 10 roundz ov smahs.
 christmas_2026.2.name=globetrottr
