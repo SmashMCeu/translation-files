@@ -18,7 +18,6 @@ chat.reward.coins=§aYou received §6%s Coins §afor completing the quest!
 chat.reward.command=§aYou received §e%s §aas a reward for completing the quest!
 chat.reward.summary=§aYou received %s §afor completing the quest!
 chat.reward.label.coins=§6%s Coins
-chat.reward.label.keys=§e%s Key(s)
 chat.reward.label.pro_token=§3%s Pro Token(s)
 chat.reward.label.rank=§b%s Day(s) %s
 chat.reward.key_usage=§7Open the chest opening with §e/chestopening §7to spend your keys.
