@@ -295,20 +295,6 @@ chat.no_abuse.disabled=§cDon't disturb mode disabled.
 
 # Christmas Event
 entity.name.santa=§c§lAdvent calendar
-christmas.chat.reward.in_future=§cYou can't open this door yet!
-christmas.chat.reward.in_past=§cYou can't open this door anymore!
-christmas.chat.reward.already_claimed=§cYou have already opened this door.
-christmas.chat.reward.claimed=§aYou opened the door §c§l%s.
-christmas.chat.reward.coins=§aYou were rewarded with §e%s Coins
-christmas.chat.reward.vipkeys=§aYou were rewarded §e%s VIP-Key(s)
-christmas.chat.reward.votekeys=§aYou were rewarded §e%s Vote-Key(s).
-christmas.chat.reward.rank=§aYou were rewarded with a §erank upgrade §afor §e%s day(s)§a.
-christmas.chat.reward.gadget=§aYou were rewarded with the §e%s §aGadget
-christmas.chat.reward.refund=§aYou were rewarded §e%s Coins§a.
-christmas.inventory.calendar=§8➤ §c§lAdvent calendar
-christmas.item.name=§c§lDoor %s
-christmas.item.lore=§7➥ Click to open
-christmas.item.lore_claimed=§7➥ Already claimed
 
 # Gadget Chat Messages
 chat.gadget.hot_pumpkin.receive=§cYou got a hot pumpkin. Give it to someone before it explodes
