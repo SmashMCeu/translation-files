@@ -16,14 +16,7 @@ chat.reward.already_claimed=§cYou have already claimed this reward.
 chat.reward.quest_not_completed=§cYou have not completed the quest yet. Complete it first to claim the reward.
 chat.reward.coins=§aYou received §6%s Coins §afor completing the quest!
 chat.reward.command=§aYou received §e%s §aas a reward for completing the quest!
-chat.reward.summary=§aYou received %s §afor completing the quest!
-chat.reward.label.coins=§6%s Coins
-chat.reward.label.keys=§e%s Key(s)
-chat.reward.label.pro_token=§3%s Pro Token(s)
-chat.reward.label.rank=§b%s Day(s) %s
-chat.reward.key_usage=§7Open the chest opening with §e/chestopening §7to spend your keys.
 chat.reward.vipkeys=§aYou received §e%s VIP-Key(s) §afor completing the quest. Use them in Smash to try out Pro Characters.
-chat.reward.pro_token_info=§7A Pro Token lets you play one Pro character for a single round. Pick it in the §eCharacter selection §7before the round starts; the token is spent then.
 chat.reward.only_on_lobby=§cThis reward can only be claimed in the lobby.
 chat.reward.rank_upgrade=§aDu hast ein §eRangupgrade §afür §e%s Tag(e) §aerhalten.
 
