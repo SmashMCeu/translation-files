@@ -294,20 +294,6 @@ chat.no_abuse.disabled=§cNicht stören Modus deaktiviert.
 
 # Christmas Event
 entity.name.santa=§c§lAdventskalender
-christmas.chat.reward.in_future=§cDu kannst dieses Türchen noch nicht öffnen!
-christmas.chat.reward.in_past=§cDu kannst dieses Türchen nicht mehr öffnen!
-christmas.chat.reward.already_claimed=§cDu hast dieses Türchen bereits geöffnet.
-christmas.chat.reward.claimed=§aDu hast das §c§l%s Türchen §ageöffnet.
-christmas.chat.reward.coins=§aDu hast §e%s Coins §aerhalten.
-christmas.chat.reward.vipkeys=§aDu hast §e%s VIP-Key(s) §aerhalten.
-christmas.chat.reward.votekeys=§aDu hast §e%s Vote-Key(s) §aerhalten.
-christmas.chat.reward.rank=§aDu hast ein §eRangupgrade §afür §e%s Tag(e) §aerhalten.
-christmas.chat.reward.gadget=§aDu hast das §e%s §aGadget erhalten.
-christmas.chat.reward.refund=§aDu kannst diese Belohnung nicht bekommen, da dir diese nix bringt, dafür erhäst du §e%s Coins§a.
-christmas.inventory.calendar=§8➤ §c§lAdventskalender
-christmas.item.name=§c§l%s. Türchen
-christmas.item.lore=§7➥ Klicke zum öffnen
-christmas.item.lore_claimed=§7➥ Bereits geöffnet
 
 # Gadget Chat Messages
 chat.gadget.hot_pumpkin.receive=§cDu hast einen heißen Kürbis bekommen, gib ihn weiter bevor er explodiert!
