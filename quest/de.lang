@@ -8,6 +8,7 @@ lore.quest.difficulty.normal=§e§lMittel
 lore.quest.difficulty.hard=§c§lSchwer
 lore.quest.progress=§8➥ §7Fortschritt: %s
 lore.quest.unclaimed=§a§lHole deine Belohnung mit einem Klick ab!
+lore.quest.claim_all=§a§lKlicke§a, um alle offenen Belohnungen abzuholen!
 lore.quest.completed=§a§lERLEDIGT §7✔
 lore.quest.progress.overall=§7Gesamtfortschritt: §b%s %%
 
@@ -17,6 +18,9 @@ chat.reward.quest_not_completed=§cDu hast die Quest noch nicht abgeschlossen. S
 chat.reward.coins=§aDir wurden §6%s Coins §afür das Abschließen der Quest gutgeschrieben!
 chat.reward.command=§aDu hast §e%s §aals Belohnung für das Abschließen der Quest erhalten!
 chat.reward.summary=§aDu hast %s §afür das Abschließen der Quest erhalten!
+chat.reward.claim_all.summary=§aDu hast Belohnungen für §6%s §aQuests erhalten: %s
+chat.reward.claim_all.none=§7Du hast gerade keine Quest-Belohnungen zum Abholen.
+chat.reward.claim_all.reminder=§eDu hast §6%s §eQuest-Belohnungen offen. §a§l[Klicken zum Einsammeln]
 chat.reward.label.coins=§6%s Coins
 chat.reward.label.keys=§e%s Schlüssel
 chat.reward.label.pro_token=§3%s Pro-Token
