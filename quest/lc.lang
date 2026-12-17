@@ -1,4 +1,7 @@
 chat.reward.summary=§au got %s §afor doin teh quest!
+chat.reward.claim_all.summary=§au got rewardz for §6%s §aquestz: %s
+chat.reward.claim_all.none=§7u got no quest rewardz to grab rn.
+chat.reward.claim_all.reminder=§eu got §6%s §equest rewardz waitin. §a§l[click to grab]
 chat.reward.label.coins=§6%s coinz
 chat.reward.label.keys=§e%s key(z)
 chat.reward.label.pro_token=§3%s pro token(z)
