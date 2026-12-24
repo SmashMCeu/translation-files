@@ -8,6 +8,7 @@ lore.quest.difficulty.normal=§e§lNormal
 lore.quest.difficulty.hard=§c§lHard
 lore.quest.progress=§8➥ §7Progress: %s
 lore.quest.unclaimed=§a§lClick to claim your reward!
+lore.quest.claim_all=§a§lClick§a to claim every waiting reward!
 lore.quest.completed=§a§lCOMPLETED §7✔
 lore.quest.progress.overall=§7Overall progress: §b%s %%
 
@@ -17,6 +18,9 @@ chat.reward.quest_not_completed=§cYou have not completed the quest yet. Complet
 chat.reward.coins=§aYou received §6%s Coins §afor completing the quest!
 chat.reward.command=§aYou received §e%s §aas a reward for completing the quest!
 chat.reward.summary=§aYou received %s §afor completing the quest!
+chat.reward.claim_all.summary=§aYou received rewards for §6%s §aquests: %s
+chat.reward.claim_all.none=§7You have no quest rewards to claim right now.
+chat.reward.claim_all.reminder=§eYou have §6%s §equest rewards waiting. §a§l[Click to claim]
 chat.reward.label.coins=§6%s Coins
 chat.reward.label.keys=§e%s Key(s)
 chat.reward.label.pro_token=§3%s Pro Token(s)
